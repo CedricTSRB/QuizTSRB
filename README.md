@@ -14,7 +14,8 @@ Eine moderne, kostenlose Quiz-Website auf Deutsch – direkt im Browser spielbar
 - Tages-Challenge mit datumsabhängiger Fragenauswahl
 - Punktezähler (100 Punkte je richtiger Antwort plus Serienbonus), Spielstatistiken, lokale Bestwerte
 - Responsives Design, Dark-/Light-Mode, Tastenkürzel 1–4
-- Keine Benutzerkonten, kein Tracking, keine Serververbindung für das Spiel
+- Keine Benutzerkonten, kein Tracking, keine Serververbindung für das Quiz
+- Separates TSRB Game Center mit Higher or Lower und Crash, gemeinsamem virtuellem Dollar-Konto und lokalem automatischem Speichern
 
 ## Lokal starten
 
@@ -50,7 +51,13 @@ Die Antworten werden für normale Quizfragen automatisch gemischt. Für Wahr/Fal
 - `questions.js` – Fragenbank
 - `app.js` – Spielmechanik, Anzeige, Speicherlogik
 - `favicon.svg` – Website-Symbol
+- `game-center.html`, `game-center.css`, `game-center.js` – separates Game Center mit zwei Minispielen
 
 ## Datenschutz
 
 Highscores, Spielanzahl und Einstellungen liegen ausschließlich im lokalen Browserspeicher (`localStorage`). Es gibt keine übergreifende Online-Rangliste.
+
+
+## TSRB Game Center
+
+Über den Link **Game Center** in der Navigation erreichst du die beiden Minispiele **Higher or Lower** und **Crash**. Beide verwenden ein gemeinsames virtuelles Dollar-Guthaben. Guthaben und persönliche Statistiken werden lokal im Browser gespeichert. Es gibt keine Echtgeldfunktion. Eine globale Rangliste mit Konten über mehrere Geräte benötigt noch einen externen Backend-/Datenbankdienst und ist derzeit daher nicht aktiv.
